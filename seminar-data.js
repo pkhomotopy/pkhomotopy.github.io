@@ -72,8 +72,14 @@ window.SIYUAN_SEMINAR = {
       durationMinutes: 120,
       speaker: "Rin Ray",
       affiliation: "University of Münster",
-      title: String.raw`Title to be announced`,
-      abstract: "",
+      title: String.raw`\(p^k\) torsion in the Lubin-Tate action`,
+      abstract: String.raw`At height \(h = p^{k-1}(p-1)\) the maximal finite subgroup \(G'\) of the Morava stabilizer group contains an element \(\sigma\) of order \(p^k\), and this \(p^k\) torsion is the part of the action on \(\pi_0 E_h\) that has only ever been available as power series. I answer two questions about it.
+
+                Does the Lubin-Tate action of the maximal finite subgroup \(G'\) admit a model by curves, built uniformly for all such \(h\) and \(p\) at once, the way elliptic curves model it at height \(2\)? Yes. From \(G'\) alone one builds an Artin-Schreier-Witt curve whose deformations map \(G'\)-equivariantly and formally smoothly onto Lubin-Tate space, so the formal group sees everything about the action except the fibers of that map.
+
+                Can the Lubin-Tate action of the maximal finite subgroup \(G'\), with its element \(\sigma\) of order \(p^k\), be described the way Lubin would: from the endomorphisms that \(\sigma\) gives the formal group and the ramification of the locus that \(\sigma\) fixes, without any curve? Yes. The fixed locus of \(\sigma\) is \(\operatorname{Spf} W[\zeta_{p^k}]\), totally ramified over \(W\), and from that ramification alone one gets the whole ring with its \(G'\)-action, one orbit of generators and one relation with its \(\sigma\)-translates, which is the input a homotopy fixed point computation for \(E_h^{hG'}\) actually wants.
+
+                The two answers are one identity read twice, \(\operatorname{Frob} = (\sigma - 1)\cdot \mathrm{unit}\), as ramification on a curve and as ramification in a number field. I will end at \(p = 3\), \(k = 2\) and the \(3\)-primary Kervaire invariant problem.`,
       location: "",
       resources: [],
       cancelled: false,
