@@ -45,7 +45,10 @@ window.SIYUAN_SEMINAR = {
       title: String.raw`Smooth knots in the metastable range via orthogonal calculus`,
       abstract: String.raw`The homotopy groups of spheres are closely tied to classification problems in differential topology. Seminal work of Haefliger gave a homotopy classification of the smooth knot group \(C_n^q = \pi_0 \mathrm{Emb}(S^n,S^{n+q})\) in codimension \(q\geq 3\) in terms of the fiber of the unstable \(J\)-homomorphism. I will describe how this classification may be combined with the methods of Weiss's orthogonal calculus to identify the groups \(C_n^q\) in the metastable range \(n \leq 3(q-2)\) with the homotopy groups of a certain Thom spectrum over \(BO(2)\).`,
       location: "",
-      resources: [],
+      resources: [
+        { label: "YouTube", url: "https://www.youtube.com/watch?v=JGaSEOWIyoA" },
+        { label: "Bilibili", url: "https://www.bilibili.com/video/BV1sACMzxEPN/?spm_id_from=333.1387.homepage.video_card.click&vd_source=05f011fcbd50f5e0c19d00b1844a0ae9" },
+      ],
       cancelled: false,
       published: true,
     },
@@ -60,7 +63,10 @@ window.SIYUAN_SEMINAR = {
       title: String.raw`An equivariant Landweber exact functor theorem`,
       abstract: String.raw`Chromatic homotopy theory studies the periodic phenomena in stable homotopy theory through formal groups. For a compact abelian Lie group \(G\), these ideas admit natural \(G\)-equivariant refinements. In this talk, I will give an overview of \(G\)-equivariant formal groups, and then give an equivariant version of the Landweber exact functor theorem, which provides a criterion for when a \(G\)-formal group law over a graded ring \(R\) can be realized by a \(G\)-equivariant complex oriented cohomology theory. As an application, I will discuss the Landweber exactness of \(G\)-formal groups arising from non-equivariant formal group laws and from elliptic curves.`,
       location: "",
-      resources: [],
+      resources: [
+        { label: "YouTube", url: "https://www.youtube.com/watch?v=MUw7ROIva8s" },
+        { label: "Bilibili", url: "https://www.bilibili.com/video/BV1EUCPzMERu/?spm_id_from=333.1387.homepage.video_card.click&vd_source=05f011fcbd50f5e0c19d00b1844a0ae9" },
+      ],
       cancelled: false,
       published: true,
     },
