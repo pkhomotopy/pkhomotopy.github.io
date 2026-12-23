@@ -111,6 +111,21 @@ window.SIYUAN_SEMINAR = {
       published: true,
     },
 
+    {
+      id: "mayuko-yamashita",
+      date: "2026-12-28",
+      time: "16:00",
+      durationMinutes: 120,
+      speaker: "Mayuko Yamashita",
+      affiliation: "Perimeter Institute for Theoretical Physics",
+      title: String.raw`Category and computation in equivariant TMF`,
+      abstract: String.raw`Equivariant TMF carries a natural categorical structure. For \(U(n)\), \(SU(n)\) and \(Sp(n)\), restriction and Euler-class multiplication form fiber sequences that assemble into what Ying-Hsuan Lin and I call “ladders”. Through Segal–Stolz–Teichner, these have a physical meaning in terms of 2d SQFTs with symmetry. With finite models, a ladder becomes a category of CW spectra, which is exactly what Weinan Lin's program SSeqCpp exploits to determine Adams differentials. Unlike in Lin–Wang–Xu's work on the Kervaire invariant problem, where the category is auxiliary, here the category is itself the object of interest. I will explain this structure and report on machine computations.`,
+      location: "",
+      resources: [],
+      cancelled: false,
+      published: true,
+    },
+
     // NEW TALK TEMPLATE — copy this block and paste it above this comment.
     /*
     {
